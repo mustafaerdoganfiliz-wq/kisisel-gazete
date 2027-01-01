@@ -1,0 +1,23 @@
+name: Haberleri güncelle
+on:
+  schedule:
+    - cron: "15 */2 * * *"   # iki saatte bir
+    - cron: "30 2 * * *"     # her sabah 05:30 (Türkiye saati)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/haberleri_topla.py
+      - run: |
+          git config user.name "gazete-bot"
+          git config user.email "gazete-bot@users.noreply.github.com"
+          git add data/haberler.json
+          git diff --cached --quiet || git commit -m "Haberler güncellendi"
+          git push

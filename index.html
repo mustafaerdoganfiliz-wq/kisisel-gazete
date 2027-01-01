@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kişisel Gazete</title>
+<link rel="stylesheet" href="gazete.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="ikon/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Gazetem">
+<meta name="theme-color" content="#111111">
+<style>
+  body { margin: 0; background: #e9e6df; font-family: "GSans", sans-serif; color: #111; }
+  #ust { position: sticky; top: 0; z-index: 5; background: #111; color: #fff; display: flex; gap: 6px;
+    align-items: center; padding: 8px 10px; }
+  #ust .ad { flex: 1; font-family: "GKunye", serif; font-size: 17px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #ust button { background: #fff; color: #111; border: 0; border-radius: 18px; padding: 8px 13px; font-size: 14px; font-weight: bold; }
+  #ust button.ikincil { background: #444; color: #fff; }
+  #durum { padding: 8px 12px; font-size: 13px; color: #333; }
+  #onizleme { margin: 6px auto; box-shadow: 0 2px 10px rgba(0,0,0,.25); overflow: hidden; }
+  #ayarlar { display: none; padding: 14px; background: #fff; }
+  #ayarlar label { display: block; font-size: 13px; font-weight: bold; margin: 12px 0 4px; }
+  #ayarlar input[type=text], #ayarlar textarea, #ayarlar select, #ayarlar input[type=time] {
+    width: 100%; box-sizing: border-box; font-size: 15px; padding: 8px; border: 1px solid #bbb; border-radius: 6px; }
+  #ayarlar textarea { min-height: 80px; }
+  #ayarlar .satir { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 14px; }
+  #ayarlar .not { font-size: 12px; color: #555; margin-top: 3px; }
+  #ayarlar .butonlar { display: flex; gap: 8px; margin-top: 18px; }
+  #ayarlar .butonlar button { flex: 1; padding: 11px; font-size: 15px; border-radius: 8px; border: 0; background: #111; color: #fff; font-weight: bold; }
+  #ayarlar .butonlar button.iptal { background: #ddd; color: #111; }
+  @media print {
+    body { background: #fff; }
+    #ust, #durum, #ayarlar { display: none !important; }
+    #onizleme { width: auto !important; height: auto !important; margin: 0 !important; box-shadow: none !important; overflow: visible !important; }
+    #onizleme .sayfa { transform: none !important; }
+  }
+</style>
+</head>
+<body>
+<div id="ust">
+  <span class="ad" id="ustAd">Kişisel Gazete</span>
+  <button class="ikincil" id="btnYenile">Yenile</button>
+  <button class="ikincil" id="btnAyar">Ayarlar</button>
+  <button id="btnYazdir">Yazdır</button>
+</div>
+<div id="androidBant" style="display:none;background:#fff3c4;padding:10px 12px;font-size:14px">
+  Android telefondasın: <a href="KisiselGazete.apk" download style="font-weight:bold;color:#111">Kişisel Gazete uygulamasını indir</a> (sabah bildirimi ve tek dokunuşla yazdırma).</div>
+<div id="durum">Gazete hazırlanıyor…</div>
+<div id="ayarlar">
+  <div id="hosgeldin" style="display:none;background:#f3efe6;border-radius:8px;padding:12px;font-size:14px;line-height:1.4">
+    <b>Hoş geldin!</b> Bu uygulama her sabah sana özel tek sayfalık bir gazete hazırlar ve yazıcından basmana yardım eder.
+    Başlamak için şehrini (istersen ilçeni) yaz, gazetene bir ad ver ve Kaydet'e dokun.</div>
+  <label>Gazetenin adı</label>
+  <input type="text" id="aAd" placeholder="örn. Ayşe'nin Gazetesi">
+  <label>Şehir</label>
+  <input type="text" id="aSehir" placeholder="örn. Kadıköy, Bursa, Ankara">
+  <div class="not">Hava durumu ve namaz vakitleri bu şehre göre hazırlanır.</div>
+  <label>Her sabah baskı saati</label>
+  <input type="time" id="aSaat">
+  <div class="satir"><input type="checkbox" id="aAlarm"> <span>Her sabah bu saatte gazeteyi hazırla ve bildirim gönder</span></div>
+  <div class="satir"><input type="checkbox" id="aOtoYazdir"> <span>Bildirime dokununca yazdırma ekranını hemen aç</span></div>
+  <div class="not" id="iosNot" style="display:none">iPhone'da her sabah otomatik açılması için: Kestirmeler › Otomasyon › Günün Saati (06:00) › "URL'yi Aç" ile bu sayfanın adresini seç. Sayfa açılınca Yazdır'a dokunman yeterli.</div>
+  <label>Bölümler</label>
+  <div class="satir"><input type="checkbox" id="bDunya"> Dünya <input type="checkbox" id="bEkonomi"> Ekonomi <input type="checkbox" id="bSpor"> Spor <input type="checkbox" id="bTekno"> Teknoloji</div>
+  <div class="satir"><input type="checkbox" id="bSaglik"> Sağlık <input type="checkbox" id="bKultur"> Kültür-Sanat</div>
+  <div class="satir"><input type="checkbox" id="aNamaz"> <span>Namaz vakitleri</span></div>
+  <div class="satir"><input type="checkbox" id="aDoviz"> <span>Döviz kurları (TCMB)</span></div>
+  <div class="satir"><input type="checkbox" id="aTarihte"> <span>Tarihte bugün</span></div>
+  <div class="satir"><input type="checkbox" id="aSatranc"> <span>Satranç bulmacası</span></div>
+  <label>Yapılacaklar (her satır bir madde)</label>
+  <textarea id="aNotlar"></textarea>
+  <div id="icsBlok">
+  <label>Google Takvim gizli iCal adresi (isteğe bağlı)</label>
+  <input type="text" id="aIcs" placeholder="https://calendar.google.com/calendar/ical/.../basic.ics">
+  <div class="not">Google Takvim (bilgisayardan) › Ayarlar › takvimin adı › "iCal biçiminde gizli adres". Bu adresi kimseyle paylaşma.</div>
+  </div>
+  <div class="butonlar"><button class="iptal" id="btnIptal">Vazgeç</button><button id="btnKaydet">Kaydet</button></div>
+</div>
+<div id="onizleme"></div>
+<script src="chess.js"></script>
+<script src="render.js"></script>
+<script src="app.js"></script>
+<script>
+  if (!window.Android) { var n = document.getElementById("iosNot"); if (n) n.style.display = "block"; var ic = document.getElementById("icsBlok"); if (ic) ic.style.display = "none"; }
+  if (!window.Android && /Android/i.test(navigator.userAgent)) document.getElementById("androidBant").style.display = "block";
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function () {});
+</script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+/* Kişisel Sabah Gazetesi: tek sayfa A4 gazete düzeni */
+@font-face { font-family: "GSerif"; src: url("fonts/LiberationSerif-Regular.ttf"); font-weight: normal; font-style: normal; }
+@font-face { font-family: "GSerif"; src: url("fonts/LiberationSerif-Bold.ttf"); font-weight: bold; font-style: normal; }
+@font-face { font-family: "GSerif"; src: url("fonts/LiberationSerif-Italic.ttf"); font-weight: normal; font-style: italic; }
+@font-face { font-family: "GSerif"; src: url("fonts/LiberationSerif-BoldItalic.ttf"); font-weight: bold; font-style: italic; }
+@font-face { font-family: "GSans"; src: url("fonts/DejaVuSans.ttf"); font-weight: normal; }
+@font-face { font-family: "GSans"; src: url("fonts/DejaVuSans-Bold.ttf"); font-weight: bold; }
+@font-face { font-family: "GKunye"; src: url("fonts/DejaVuSerif-Bold.ttf"); font-weight: bold; }
+
+@page { size: A4; margin: 0; }
+
+.sayfa {
+  box-sizing: border-box;
+  width: 210mm; height: 297mm;
+  padding: 9mm 10mm 7mm 10mm;
+  background: #fff; color: #111;
+  font-family: "GSerif", serif; font-size: 8.4pt; line-height: 1.25;
+  overflow: hidden; position: relative;
+}
+.sayfa * { box-sizing: border-box; }
+.sayfa p { margin: 0 0 1.4mm 0; text-align: justify; hyphens: auto; }
+
+/* künye */
+.kunye { text-align: center; border-bottom: 2.2pt solid #111; padding-bottom: 1.2mm; }
+.kunye .ust { display: flex; justify-content: space-between; font-family: "GSans"; font-size: 6.2pt;
+  letter-spacing: .06em; text-transform: uppercase; color: #444; }
+.kunye h1 { font-family: "GKunye", serif; font-size: 32pt; line-height: 1; margin: 1mm 0 .6mm 0; letter-spacing: -.5pt; }
+.kunye .slogan { font-style: italic; font-size: 8pt; color: #444; }
+.tarihbar { display: flex; justify-content: space-between; align-items: center;
+  border-bottom: .6pt solid #111; margin-top: .7mm; padding: .9mm 0; font-family: "GSans";
+  font-size: 6.6pt; font-weight: bold; text-transform: uppercase; letter-spacing: .04em; }
+
+/* bölüm başlıkları */
+.etiket { font-family: "GSans"; font-size: 6.2pt; font-weight: bold; text-transform: uppercase;
+  letter-spacing: .09em; color: #111; border-top: 1.4pt solid #111; padding-top: .8mm; margin-bottom: 1.2mm; }
+.kaynak { font-style: italic; color: #555; font-size: 7pt; }
+h2.manset { font-size: 21pt; line-height: 1.05; margin: 0 0 1.6mm 0; letter-spacing: -.2pt; }
+h3 { font-size: 10.2pt; line-height: 1.12; margin: 0 0 .6mm 0; }
+h4 { font-size: 8.9pt; line-height: 1.13; margin: 0 0 .4mm 0; }
+.haber { margin-bottom: 1.8mm; padding-bottom: 1.4mm; border-bottom: .4pt solid #bbb; }
+.haber:last-child { border-bottom: 0; margin-bottom: 0; }
+
+/* ızgara */
+.ust-blok { display: grid; grid-template-columns: 1fr 54mm; column-gap: 5mm; margin-top: 3mm; }
+.manset-blok { border-right: .5pt solid #111; padding-right: 5mm; }
+.manset-gorsel { width: 100%; height: 40mm; object-fit: cover; filter: grayscale(100%) contrast(1.05);
+  margin-bottom: 1.6mm; display: block; }
+.manset-ozet { column-count: 2; column-gap: 4.5mm; font-size: 8.9pt; }
+.gundem-liste { column-count: 2; column-gap: 4.5mm; margin-top: 2mm; }
+.gundem-liste .haber { break-inside: avoid; }
+
+.yan { font-size: 8.2pt; }
+.hava-buyuk { display: flex; align-items: flex-end; gap: 2mm; }
+.hava-buyuk .derece { font-size: 30pt; font-weight: bold; line-height: .95; }
+.hava-buyuk .ikon { font-family: "GSans"; font-size: 20pt; line-height: 1; }
+.hava-buyuk .min { font-size: 11pt; color: #444; }
+.tablo { width: 100%; border-collapse: collapse; margin: 1mm 0 1.6mm 0; }
+.tablo td, .tablo th { padding: .5mm .6mm; text-align: center; border-bottom: .3pt solid #ccc; }
+.tablo th { font-family: "GSans"; font-size: 5.8pt; font-weight: normal; color: #444; text-transform: uppercase; }
+.tablo td { font-weight: bold; font-size: 8.6pt; }
+.tablo td.sol, .tablo th.sol { text-align: left; }
+.tablo .ik { font-family: "GSans"; font-weight: normal; }
+.kucuk { font-size: 7.4pt; color: #333; }
+
+.orta-blok { display: grid; grid-template-columns: 1fr 1fr 1fr; column-gap: 5mm; margin-top: 2.6mm; }
+.orta-blok > div + div { border-left: .5pt solid #111; padding-left: 5mm; }
+
+.alt-blok { display: grid; grid-template-columns: 1fr 1fr 1fr; column-gap: 5mm; margin-top: 2.6mm; }
+.alt-blok > div + div { border-left: .5pt solid #111; padding-left: 5mm; }
+.tahta { border-collapse: collapse; margin: .5mm auto 1mm auto; border: .8pt solid #111; }
+.tahta td { width: 5.6mm; height: 5.6mm; padding: 0; text-align: center; vertical-align: middle;
+  font-family: "GSans"; font-size: 12pt; line-height: 1; }
+.tahta td.k { background: #a9a9a9; }
+.tahta td.n { width: 3mm; border: 0; background: none; font-size: 5.5pt; color: #444; }
+.tahta tr.harf td { height: 3mm; font-size: 5.5pt; color: #444; background: none; }
+.liste { margin: 0; padding: 0; list-style: none; }
+.liste li { margin-bottom: 1mm; padding-left: 4.2mm; text-indent: -4.2mm; }
+.kutu { font-family: "GSans"; }
+.soz { font-style: italic; font-size: 11pt; text-align: center; line-height: 1.25; margin: 1.5mm 0 .5mm 0; }
+.soz-sahip { text-align: center; font-size: 7.4pt; color: #444; }
+.tarihte li b { font-family: "GSans"; font-size: 7pt; }
+
+.altbilgi { position: absolute; left: 10mm; right: 10mm; bottom: 6mm; border-top: .8pt solid #111;
+  padding-top: 1mm; display: flex; justify-content: space-between; font-family: "GSans"; font-size: 6pt; color: #333; }
+.altbilgi b { color: #111; }
+
+/* taşma düzeltmeleri */
+.sayfa { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+.ust-blok > *, .orta-blok > *, .alt-blok > * { min-width: 0; }
+.sayfa h2, .sayfa h3, .sayfa h4 { overflow-wrap: break-word; word-wrap: break-word; }
+.sayfa p { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
+.manset-ozet, .gundem-liste { column-fill: balance; }
+.manset-ozet p, .gundem-liste .haber { -webkit-column-break-inside: avoid; }
+.tablo { table-layout: fixed; }
+.tablo td, .tablo th { overflow: hidden; white-space: nowrap; }
+.tarihbar .miladi { font-size: 7.6pt; }
+.tarihbar .hicri { font-weight: normal; }
