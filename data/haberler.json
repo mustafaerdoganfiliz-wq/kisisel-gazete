@@ -1,157 +1,193 @@
 {
- "guncelleme": "2027-01-01T09:36Z",
+ "guncelleme": "2027-01-01T18:16Z",
  "bolumler": {
   "Manşet": [
    {
-    "baslik": "Türkiye Gazze'nin sesi oluyor: Yüz binlerce kişi Galata Köprüsü'nde",
+    "baslik": "Galata Köprüsü'nden dünyaya Gazze mesajı",
     "ozet": "Türkiye Gençlik Vakfı (TÜGVA) öncülüğünde, Milli İrade Platformu ve İnsanlık İttifakı çatısı altında, Filistin'deki katliamın durdurulması amacıyla \"Herkes sussa biz susmayız, Filistin için Galata'dayız!\" sloganıyla Galata Köprüsü'nde yüz binlerce kişi bir…",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-yuruyusu-aa-2514315.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-yuruyus-aa-2514365.jpg"
    },
    {
-    "baslik": "Katil İsrail yılın ilk saatlerinde Gazze'ye saldırdı: 15 Filistinli hayatını kaybetti",
-    "ozet": "Katil İsrail ordusunun yeni yılın ilk günü sabaha karşı Gazze kentinin doğusundaki eve düzenlediği topçu saldırısında aralarında kadın ve çocukların da bulunduğu 15 Filistinli yaşamını yitirdi.",
+    "baslik": "Katil İsrailin yeni yılın ilk gününde Gazze'ye yaptığı saldırılarda 20 kişi hayatını kaybetti",
+    "ozet": "Ölenlerden en az 2'sinin çocuk, 2'sinin kadın olduğu aktarılırken, net sayıya ilişkin henüz bilgi alınamadı.",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/gazze-saldiri-a-2494552.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-2514402.jpg"
    },
    {
-    "baslik": "KAAN test uçuşunda ilk kez iniş takımlarını kapattı",
-    "ozet": "Savunma Sanayii Başkanı Haluk Görgün, Milli Muharip Uçak KAAN'ın 31 Aralık 2026'da gerçekleştirdiği test uçuşuna ilişkin görüntüleri paylaştı. 15 bin feet irtifaya ulaşan ve 295 knot hıza çıkan KAAN, 34 dakika havada kaldığı uçuşta ilk kez iniş takımlarını da…",
-    "kaynak": "TRT Haber, 31 Aralık",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kaan-2514235.jpg"
-   },
-   {
-    "baslik": "Gıdada yeni dönem başladı: Etiketten menüye birçok kural değişti",
-    "ozet": "Tarım ve Orman Bakanlığı'nca yapılan düzenlemeler kapsamında sanayi işletmelerine, marketlere ve restoranlara tanınan geçiş süresinin tamamlanmasıyla market raflarındaki ürünlerde etiket kuralları değişti.",
+    "baslik": "Dünyada çocuklara sosyal medya kısıtlamaları yaygınlaşıyor",
+    "ozet": "Dünya genelinde birçok ülke, çocukların sağlığı ve güvenliği konusundaki endişeler nedeniyle 2026'da reşit olmayanların sosyal medya erişimini kısıtladı. En yaygın yaş eşiğinin 16 olduğu bu süreçte, aralarında Türkiye'nin de bulunduğu çok sayıda ülkede erişim…",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2160000/market-alisveris-enflasyon-depo-photos-2161465.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2302000/sosyal-medya-begeni-cocuk-getty-2303048.jpg"
    },
    {
-    "baslik": "2027'nin ilk bebekleri dünyaya geldi",
-    "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş İstanbul'da, Sağlık Bakanı Kemal Memişoğlu da Rize'de yeni yılın ilk bebeklerini ve ailelerini ziyaret etti.",
+    "baslik": "Van'ın Muradiye ilçesinde okullar bir hafta tatil edildi",
+    "ozet": "Van'ın Muradiye ilçesinde, 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle eğitime bir hafta ara verildi.",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/van-2027nin-ilk-bebekleri-aa-2514238.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2162000/okul-sinif-2162021.jpg"
    },
    {
-    "baslik": "Yollara çıkan Togg sayısı 150 bini aştı",
-    "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026'da 61 bin 222 Togg'un üretildiğini, yollara çıkan Togg sayısının 150 bin 52'ye ulaştığını bildirdi.",
-    "kaynak": "TRT Haber, 31 Aralık",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2084000/togg-2084821.jpg"
+    "baslik": "İlkokul öğrencilerinin KAAN sevinci",
+    "ozet": "Ankara'nın Kahramankazan ilçesindeki bir ilkokulda öğrenciler, okul bahçesinde bulundukları sırada Milli Muharip Uçak KAAN P1'in uçuşuna tanıklık etti.",
+    "kaynak": "TRT Haber, 1 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kaan-ucus-ogrenci-2514374.jpg"
    },
    {
-    "baslik": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
-    "ozet": "Dışişleri Bakanlığı, katil İsrail'in Suriye'nin Dera ve Kuneytra vilayetlerindeki saldırılarına ve sivillere yönelik ihlallerine sert tepki göstererek bu saldırılara derhal son verilmesini istedi.",
-    "kaynak": "TRT Haber, 31 Aralık",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1552000/disisleri-bakanligi-1553228.jpg"
+    "baslik": "Kekova batığı BBC'nin 2026 bilimsel keşifler listesinde zirvede",
+    "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Antalya'nın Kekova Adası açıklarında keşfedilen 4 bin 700 yıllık dünyanın bilinen en eski gemi batığının, BBC'nin 2026'nın en önemli 7 bilimsel keşfi listesinde ilk sırada yer aldığını duyurdu.",
+    "kaynak": "TRT Haber, 1 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2500000/kekova-batigi-2501094.jpg"
    },
    {
-    "baslik": "Haluk Görgün: Çelik Kubbe'mizi katman katman güçlendiriyoruz",
-    "ozet": "Savunma Sanayii Başkanı Haluk Görgün, Uzun Menzilli Hava ve Füze Savunma Sistemi SİPER 1'in seri üretim kabul atışının yapılarak bir batarya sisteminin daha envantere kazandırıldığını belirterek, \"Çelik Kubbe'mizi milli sistemlerimizle katman katman…",
-    "kaynak": "TRT Haber, 31 Aralık",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/siper-hava-savunma-sistemi-2514230.jpg"
+    "baslik": "Katil İsrail yılın ilk gününde Gazze'yi kana buladı: 18 ölü",
+    "ozet": "Katil İsrail'in yeni yılın ilk gününde Gazze Şeridi'ne yönelik saldırılarında, Tuffah Mahallesi'nde bir evde katledilen aynı aileden 7 kişi dahil aralarında kadın ve çocukların da bulunduğu 18 Filistinli hayatını kaybetti.",
+    "kaynak": "TRT Haber, 1 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-2514375.jpg"
+   },
+   {
+    "baslik": "Cumhurbaşkanı Erdoğan memleketi Rize'de",
+    "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, memleketi Rize'ye gitti. Cumhurbaşkanı Erdoğan, cuma namazını Sahil Camii’nde kıldı.",
+    "kaynak": "TRT Haber, 1 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/erdogan-2514371.jpg"
    }
   ],
   "Gündem": [
    {
-    "baslik": "Demir yolları 294 milyon yolcuya hizmet verdi",
-    "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 2026'da yüksek hızlı, anahat, bölgesel trenler ve kent içi hatlarıyla yaklaşık 294 milyon yolcuya ulaşım imkanı sağladıklarını bildirdi.",
+    "baslik": "Filenin Sultanları 'dünyanın en iyi 9. takımı'",
+    "ozet": "Türkiye A Milli Kadın Voleybol Takımımız, Uluslararası Spor Basını Birliği'nin 2026 yılı oylamasında yılın takımları kategorisinde 9. oldu. İspanya Erkek Futbol Milli Takımı birinci, Paris Saint-Germain futbol takımı ikinci, Arjantin Erkek Futbol Milli Takımı…",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1594000/demir-yolu-yht-yuksek-hizli-tren-aa-1594336.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2470000/filenin-sultanlari-aa-2470376.jpg"
    },
    {
-    "baslik": "Adalet Bakanı Gürlek, Galata Köprüsü'ndeki Filistin'e destek yürüyüşüne katıldı",
-    "ozet": "Adalet Bakanı Akın Gürlek, Galata Köprüsü'nde düzenlenen Filistin'e destek eyleminde, Gazze halkının yalnız olmadığını belirterek, Uluslararası Ceza Mahkemesi'nde açılan davaların takipçisi olacaklarını söyledi.",
+    "baslik": "Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret etti",
+    "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan, yılın ilk gününde Rize Kültür ve Sanat Merkezi'ni ziyaret etti.",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/akin-gurlek-aa-2514357.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/emine-erdogan-rize-2514380.jpg"
    },
    {
-    "baslik": "Filistin'e Destek Platformu Başkanı Kabaktepe: Zaman İsrail'in aleyhine işlemektedir",
-    "ozet": "Filistin'e Destek Platformu Başkanı Osman Nuri Kabaktepe, \"Zaman İsrail'in aleyhine işlemektedir. Belki bugün, belki yarın, belki yarından da yakın Mescid-i Aksa'da hep beraber bu toplantımızı gerçekleştireceğiz\" dedi.",
+    "baslik": "ROKETSAN 2026'yı küresel başarı ve rekorlarla kapattı",
+    "ozet": "Türkiye'nin roket, füze ve mühimmat teknolojilerindeki öncü kuruluşu ROKETSAN, 2026 yılında küresel başarı ve rekorlara imza attı. İhracatta 1 milyar dolar barajını aşan ROKETSAN'ın ürün ve sistemleri 40'tan fazla ülkede kullanılıyorç",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kabaktepe-aa-2514356.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2458000/roketsan-saha-2026-2458601.jpg"
    },
    {
-    "baslik": "Herkes sussa biz susmayız diyen 670 bin kişi yılın ilk gününde Galata Köprüsü'nde",
-    "ozet": "Filistin'deki katliama \"dur\" demek için yeni yılın ilk gününde düzenlenen yürüyüş için yaklaşık 670 bin kişi Galata Köprüsü'nde bir araya geldi.",
+    "baslik": "Tuzla'da kaçak silah imalathanesine operasyon",
+    "ozet": "Tuzla'da bir depoya düzenlenen operasyonda 103 ruhsatsız tabanca ele geçirildi, 2 şüpheli gözaltına alındı.",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/galata-koprusu-yuruyus-aa-2514342.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kacak-silah-imalat-2514379.jpg"
    },
    {
-    "baslik": "Bilal Erdoğan: Filistin'i yok edemeyeceksiniz, bağımsızlık ateşini söndüremeyeceksiniz",
-    "ozet": "TGTV Mütevelli Heyeti Başkanı ve TÜGVA Yüksek İstişare Kurulu Üyesi Erdoğan, Galata Köprüsü'nde düzenlenen Filistin'e destek gösterisinde yaptığı konuşmada, \"Filistin'i yok edemeyeceksiniz, Filistin'in bağımsızlık ateşini söndüremeyeceksiniz\" dedi. Erdoğan,…",
+    "baslik": "Diyanet İşleri Başkanlığının Stratejik Planı güncellendi",
+    "ozet": "Diyanet İşleri Başkanlığı, dini kavram ve değerleri istismar eden yapı, oluşum, eylem ve söylemler hakkında toplumu bilinçlendirecek, din hizmetlerinin nicelik ve niteliğini artıracak.",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/bilal-erdogan-2514340.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1486000/diyanet-isleri-baskanligi-1486102.jpg"
    },
    {
-    "baslik": "Türkiye Gazze'nin sesi oluyor: Yüz binlerce kişi Galata Köprüsü'nde",
-    "ozet": "Türkiye Gençlik Vakfı (TÜGVA) öncülüğünde, Milli İrade Platformu ve İnsanlık İttifakı çatısı altında, Filistin'deki katliamın durdurulması amacıyla \"Herkes sussa biz susmayız, Filistin için Galata'dayız!\" sloganıyla Galata Köprüsü'nde yüz binlerce kişi bir…",
+    "baslik": "Cumhurbaşkanı Erdoğan, MHP Genel Başkanı Bahçeli'nin doğum gününü kutladı",
+    "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Milliyetçi Hareket Partisi (MHP) Genel Başkanı Devlet Bahçeli'ye 79 kırmızı gülden oluşan çiçek göndererek doğum gününü kutladı.",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-yuruyusu-aa-2514315.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2432000/erdogan-bahceli-aa-2433397.jpg"
    },
    {
-    "baslik": "Binlerce kişi Büyük Filistin Yürüyüşü öncesi toplanmaya başladı",
-    "ozet": "İnsanlık İttifakı ve Milli İrade Platformu çatısı altında, Filistin'deki katliama \"dur\" demek amacıyla İstanbul'daki Galata Köprüsü'nde düzenlenecek yürüyüşe katılacak olanlar toplanmaya başladı.",
+    "baslik": "İletişim Başkanı Duran: Gazze için bir araya gelen yüz binlerce katılımcı güçlü bir mesaj verdi",
+    "ozet": "İletişim Başkanı Burhanettin Duran, 2027 yılının ilk sabahında Galata Köprüsü'nde Gazze için bir araya gelen yüz binlerce katılımcının insanlığın ortak vicdanına seslenen güçlü bir mesaj verdiğini belirterek, Türkiye'nin Filistin halkının haklarını savunmayı…",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-yuruyus-aa-2514293.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2498000/burhanettin-duran-2499878.jpg"
    },
    {
-    "baslik": "Hudut kartalları yeni yılı eksi 25 derecede görev başında karşıladı",
-    "ozet": "Hakkari'nin Yüksekova ilçesinde eksi 25 dereceye ulaşan dondurucu soğukta gelişmiş teknolojik sistemler ve devriyelerle Türkiye-İran sınırının güvenliğini sağlayan \"hudut kartalları\", ülkenin huzur ve güvenliği için yeni yıla elleri tetikte, gözleri sınır…",
+    "baslik": "Cumhurbaşkanı Erdoğan memleketi Rize'de",
+    "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, memleketi Rize'ye gitti. Cumhurbaşkanı Erdoğan, cuma namazını Sahil Camii’nde kıldı.",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/hudut-kartallari-sinir-guvenligi-turkiye-iran-siniri-aa-2514241.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/erdogan-2514371.jpg"
    }
   ],
   "Dünya": [
    {
-    "baslik": "Dünya gündeminin ana eksenini 2027'de seçimler ve uluslararası zirveler oluşturacak",
-    "ozet": "Küresel ajandanın 2027'de, planlanan seçimler ile üst düzey siyasi ve ekonomik zirveler ekseninde şekillenmesi bekleniyor.",
+    "baslik": "İngiltere, güvenlik gerekçesiyle İran'daki personelini geçici olarak geri çekti",
+    "ozet": "İngiltere, güvenlik durumu nedeniyle İran'daki personelini geçici olarak geri çektiğini bildirdi.",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2020000/birlesmis-milletler-aa-2020526.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/british-embassy-in-tehran-2514403.jpg"
    },
    {
-    "baslik": "İran ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankeri alev aldı",
-    "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusundaki yasaklı bölgeye giren 2 petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
+    "baslik": "Katil İsrailin yeni yılın ilk gününde Gazze'ye yaptığı saldırılarda 20 kişi hayatını kaybetti",
+    "ozet": "Ölenlerden en az 2'sinin çocuk, 2'sinin kadın olduğu aktarılırken, net sayıya ilişkin henüz bilgi alınamadı.",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2498000/hurmuz-2498930.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-2514402.jpg"
    },
    {
-    "baslik": "2026'da çatışmalarda ölen ABD askeri sayısı, önceki 4 yılın toplamının iki katını aştı",
-    "ozet": "ABD'nin 2026'da çatışmalarda 11 askerini kaybettiği, bu sayının 2022-2025 döneminde çatışmalarda hayatını kaybeden ABD askerlerinin toplam sayısının iki katından fazla olduğu bildirildi.",
+    "baslik": "UNIFIL: Lübnan'dan kademeli çekilmeye başladık, süreci 2027 sonuna kadar tamamlayacağız",
+    "ozet": "Görev süresi sona eren Birleşmiş Milletler Lübnan Geçici Barış Gücü (UNIFIL), Lübnan'daki asker sayısını azaltmaya ve ülkeden kademeli olarak çekilmeye başladığını, sürecin 2027 sonuna kadar tamamlanacağını duyurdu.",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1716000/abd-asker-iraq-reu-1717946.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2288000/lubnan-2289302.jpg"
    },
    {
-    "baslik": "Anthropic, kullanıcı verilerinin korunmasına ilişkin yaşanan sorunlar nedeniyle özür diledi",
-    "ozet": "ABD merkezli yapay zeka şirketi Anthropic, kullanıcı verilerinin korunması ve dolandırıcılığın önlenmesine yönelik sistemlerinde tespit edilen hatalar nedeniyle özür dileyerek veri toplama uygulamalarını gözden geçireceğini bildirdi.",
+    "baslik": "Katil İsrail saldırısında ailesiyle ölen Filistinli sağlıkçıdan geriye acı bir hikaye kaldı",
+    "ozet": "Katil İsrail ordusunun Gazze Şeridi'nin doğusundaki Tuffah Mahallesi'nde bir eve düzenlediği saldırıda hamile eşi ile 2 çocuğu dahil ailesinden 6 kişiyle birlikte hayatını kaybeden Filistinli sağlık görevlisi Velid el-Halili'den geriye yürek burkan bir hikaye…",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2504000/anthropic-2504988.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2506000/gazze-a-2506561.jpg"
    },
    {
-    "baslik": "Kanada Başbakanı Carney, ABD'nin gümrük vergisi artışının hiçbir haklı gerekçesi olmadığını belirtti",
-    "ozet": "Kanada Başbakanı Mark Carney, ABD'nin Kanada menşeli binek araçlara yönelik gümrük vergisini yüzde 35'e çıkarma kararının hiçbir haklı gerekçesi olmadığını belirtti.",
+    "baslik": "Dünyanın ruhumun ruhu sözleriyle tanıdığı Gazzeli Rim'in babasından Türk halkına teşekkür",
+    "ozet": "İsrail saldırısında 3 yaşında hayatını kaybeden Gazzeli Rim Nebhan'ın babası Ali Bedvan, İstanbul'da Galata Köprüsü'nde düzenlenen Filistin'e destek eyleminde, Gazze'deki tüm anne ve babalar adına Türk halkına teşekkür etti.",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2346000/mark-carney-reu-2347009.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/sssss-2514376.jpg"
    },
    {
-    "baslik": "AB dönem başkanlığı Litvanya'ya geçti",
-    "ozet": "AB'ye 2004'te üye olan Litvanya, 2013'ün ardından ikinci kez üstlendiği dönem başkanlığını 30 Haziran'a kadar yürütecek.",
+    "baslik": "AB'de ilk: Yunanistan'da 15 yaş altına sosyal medya yasağı başladı",
+    "ozet": "Yunanistan'da 15 yaşından küçük çocukların sosyal medya platformlarına erişimini yasaklayan düzenleme yürürlüğe girdi. Yunanistan, böylece Avrupa Birliği'nde (AB) ülke genelinde sosyal medya kullanımına yönelik bu kapsamda yaş sınırı uygulayan ilk ülke oldu.",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2410000/litvanya-aa-2411222.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2496000/sosyal-medya-yasaklari-2497476.jpg"
    },
    {
-    "baslik": "Katil İsrail yılın ilk saatlerinde Gazze'ye saldırdı: 15 Filistinli hayatını kaybetti",
-    "ozet": "Katil İsrail ordusunun yeni yılın ilk günü sabaha karşı Gazze kentinin doğusundaki eve düzenlediği topçu saldırısında aralarında kadın ve çocukların da bulunduğu 15 Filistinli yaşamını yitirdi.",
+    "baslik": "Avusturya'da yılbaşı kutlamalarında en az 30 kişi yaralandı",
+    "ozet": "Avusturya'da yılbaşı kutlamaları sırasında havai fişek ve maytaplar nedeniyle aralarında 2 çocuğun da bulunduğu en az 30 kişi yaralandı.",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/gazze-saldiri-a-2494552.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1682000/havai-fisek-aa-1682241.jpg"
    },
    {
-    "baslik": "ABD'de farklı bir diyabet türü resmen tanındı",
-    "ozet": "Uluslararası Diyabet Federasyonunun (IDF) 2025'te resmen tanıdığı yetersiz beslenmeye bağlı tip 5 diyabet, Amerikan Diyabet Birliği tarafından da Aralık 2026'da yayımlanan 2027 kılavuz güncellemesinde resmi bir alt tür olarak kabul edildi.",
+    "baslik": "Hollanda'da havai fişek yasağının uygulandığı ilk yılbaşında 1 kişi öldü",
+    "ozet": "Hollanda'da ülke genelinde havai fişek yasağının ilk kez uygulandığı yılbaşı gecesinde, Oldenzaal kentinde meydana gelen havai fişek patlamasında 1 kişi hayatını kaybetti.",
     "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2416000/diyabet-2416614.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1934000/havai-fisek-aa-1934195.jpg"
    }
   ],
   "Ekonomi": [
+   {
+    "baslik": "Tarım ve Orman Bakanlığı'ndan 'beyaz et üretimi ve arzı'na ilişkin açıklama",
+    "ozet": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği'nin bugünden itibaren üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye veya tüketicileri olumsuz etkileyecek üretim daralmasına…",
+    "kaynak": "TRT Haber, 1 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2122000/tavuk-eti-2123087.jpg"
+   },
+   {
+    "baslik": "Mehmet Şimşek: Emeklilerin alım gücünü iyileştireceğiz, kazanımlar refaha yansıyacak",
+    "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, ekonomik kazanımların vatandaşların refahına daha güçlü yansıması için çalışmayı sürdüreceklerini belirterek, \"Önceliklerimiz emeklilerimizin alım gücünü iyileştirmek, sosyal konut projelerini hızlandırmak, gençlerimizin…",
+    "kaynak": "TRT Haber, 1 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2148000/mehmet-simsek-2149581.jpg"
+   },
+   {
+    "baslik": "Elektrik santrallerine kasımda 1,09 milyar liralık destek",
+    "ozet": "Türkiye Elektrik İletim AŞ (TEİAŞ), 14 elektrik üretim santraline kasım ayı için 1 milyar 87 milyon 800 bin lira kapasite ödemesi yapacak.",
+    "kaynak": "TRT Haber, 1 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2330000/elektrik-dh-2330403.jpg"
+   },
+   {
+    "baslik": "2026'da 21 tünel ve 161 köprü tamamlandı",
+    "ozet": "Türkiye'de, 2026 yılında toplam 62,8 kilometre uzunluğunda 21 tünel ile 28,7 kilometre uzunluğunda 161 köprünün yapımı tamamlandı.",
+    "kaynak": "TRT Haber, 1 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/alacabel-tuneli-2514372.jpg"
+   },
+   {
+    "baslik": "Enerjide siber güvenlik ihtiyacı artıyor",
+    "ozet": "Akıllı şebekeler, SCADA sistemleri ve bağlantılı cihazların yaygınlaşması enerji altyapılarının saldırı yüzeyini genişletiyor. Uluslararası Enerji Ajansı verileri ve sektör değerlendirmeleri, yapay zekanın hem tehdit hem savunma aracı olduğu yeni dönemde…",
+    "kaynak": "TRT Haber, 1 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2172000/enerji-uretimi-getty-2172234.jpg"
+   },
+   {
+    "baslik": "Enerji diplomasisinde dört kıtada Türkiye imzası",
+    "ozet": "Türkiye, 2026'da Avrupa, Asya, Afrika ve Kuzey Amerika'daki ülkeler ve küresel şirketlerle yürüttüğü enerji ve madencilik diplomasisiyle tedarik kaynaklarını çeşitlendirerek arz güvenliğini güçlendirdi.",
+    "kaynak": "TRT Haber, 1 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2448000/trt-enerji-2449841.jpg"
+   },
    {
     "baslik": "Aralık ayı enflasyonu pazartesi günü açıklanacak",
     "ozet": "Türkiye İstatistik Kurumu (TÜİK), aralık ayı enflasyon verilerini 4 Ocak Pazartesi günü saat 10.00'da duyuracak.",
@@ -163,42 +199,6 @@
     "ozet": "Ticaret Bakanlığı, bilimsel ve teknolojik araştırma, geliştirme (Ar-Ge) ve benzeri faaliyetlerde kullanılacak eşyanın posta ve hızlı kargo yoluyla ithalatına kolaylık getirildiğini duyurdu.",
     "kaynak": "TRT Haber, 1 Ocak",
     "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2334000/ticaret-bakanligi-2334774.jpg"
-   },
-   {
-    "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başladı",
-    "ozet": "Ekonomik olması dolayısıyla çok sayıda kişinin tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu trafik sigortası uygulaması bugün itibarıyla başladı.",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/motorlu-bisiklet-2514358.jpg"
-   },
-   {
-    "baslik": "Kırsal kalkınma hamlesi yeni destek koşullarıyla güçlenecek",
-    "ozet": "Türkiye'nin gıda arz güvenliğinde stratejik rol oynayan tarımsal kredilerinde yeni dönemde uygulanacak güncel kurallar üreticinin finansmana erişimini kolaylaştıracak.",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2456000/kirsal-kalkinma-2457316.jpg"
-   },
-   {
-    "baslik": "Gümüş 2026'yı son 45 yılın en sert düşüşüyle kapattı",
-    "ozet": "Gümüşün ons fiyatı, yüksek enflasyon ve faizler, güçlü dolar ve küresel büyümeye ilişkin endişelerin etkisiyle geçen yıl yüzde 40,6 gerileyerek 1981'den bu yana en sert yıllık düşüşünü kaydetti.",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2424000/gumus-2424378.jpg"
-   },
-   {
-    "baslik": "Türkiye'nin euroyla dış ticareti yaklaşık 5 yılda 1 trilyon euroyu aştı",
-    "ozet": "Türkiye'nin euroyla ihracatı yaklaşık 5 yılda toplam 560,1 milyar euro, ithalatı 461,2 milyar euro olurken bu dönemde söz konusu para birimiyle ticaret hacmi 1 trilyon euroyu aştı.",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2496000/ihracat-aa-2497465.jpg"
-   },
-   {
-    "baslik": "Gıdada yeni dönem başladı: Etiketten menüye birçok kural değişti",
-    "ozet": "Tarım ve Orman Bakanlığı'nca yapılan düzenlemeler kapsamında sanayi işletmelerine, marketlere ve restoranlara tanınan geçiş süresinin tamamlanmasıyla market raflarındaki ürünlerde etiket kuralları değişti.",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2160000/market-alisveris-enflasyon-depo-photos-2161465.jpg"
-   },
-   {
-    "baslik": "Taşınmaz satışlarında Güvenli Ödeme Sistemi başladı",
-    "ozet": "Ticaret Bakanlığı, taşınmaz satışlarında alıcı ve satıcıların dolandırıcılık ve hırsızlık risklerine karşı korunması amacıyla geliştirilen Güvenli Ödeme Sistemi'nin bugünden itibaren zorunlu olarak uygulanacağını bildirdi.",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1946000/sozlesme-ev-sahibi-kiraci-emlakci-getty-1947952.jpg"
    }
   ],
   "Spor": [
@@ -353,6 +353,12 @@
   ],
   "Kültür-Sanat": [
    {
+    "baslik": "Kekova batığı BBC'nin 2026 bilimsel keşifler listesinde zirvede",
+    "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Antalya'nın Kekova Adası açıklarında keşfedilen 4 bin 700 yıllık dünyanın bilinen en eski gemi batığının, BBC'nin 2026'nın en önemli 7 bilimsel keşfi listesinde ilk sırada yer aldığını duyurdu.",
+    "kaynak": "TRT Haber, 1 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2500000/kekova-batigi-2501094.jpg"
+   },
+   {
     "baslik": "CSO Ada Ankara, yeni yılda birçok etkinliğe ev sahipliği yapacak",
     "ozet": "CSO Ada Ankara, yeni yılın ilk ayında klasik müzikten Türk müziğine, tiyatro oyunlarından müzikallere, çocuk etkinliklerinden atölyelere uzanan programıyla sanatseverleri ağırlayacak.",
     "kaynak": "TRT Haber, 31 Aralık",
@@ -393,12 +399,6 @@
     "ozet": "Okçular Vakfı ve Türkiye Yazma Eserler Kurumu Başkanlığı iş birliğiyle, Osmanlı hat ekolünün kurucularından Şeyh Hamdullah hattıyla hazırlanan, İslam alimi Sagani'nin sahih hadislere dayanan \"Meşariku'l-Envari'n-Nebeviyye\" adlı eserinin tıpkıbasımı tanıtıldı…",
     "kaynak": "TRT Haber, 28 Aralık",
     "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/2513535.jpg"
-   },
-   {
-    "baslik": "Türkiye 2026'da dünya sahnelerinin önemli isimlerini ağırladı",
-    "ozet": "Kültür ve sanat açısından hareketli geçen 2026 yılında Türkiye, klasik müzik ve opera devlerinden rock ve metal efsanelerine, caz virtüözlerinden pop, hip hop ve elektronik müzik yıldızları ile dünyaca ünlü dans ve bale topluluklarına kadar pek çok…",
-    "kaynak": "TRT Haber, 28 Aralık",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/kultur-sanat-aa-2513515.jpg"
    }
   ]
  },
