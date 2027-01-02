@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-02T09:14Z",
+ "guncelleme": "2027-01-02T09:27Z",
  "bolumler": {
   "Manşet": [
    {
@@ -103,6 +103,18 @@
   ],
   "Dünya": [
    {
+    "baslik": "Trump ile Eisenkot'un İran'a yönelik saldırıların başlatılması konusunda geçen hafta anlaştığı iddiası",
+    "ozet": "ABD Başkanı Donald Trump ile İsrail Başbakanı Gadi Eisenkot'un, geçen hafta Mar-a-Lago'da yaptıkları görüşme sırasında İran'a yönelik saldırıların yeniden başlatılması konusunda anlaştıkları ileri sürüldü.",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/trump-ve-israel-2514405.jpg"
+   },
+   {
+    "baslik": "İsrail, birçok cephede savaşa hazırlanıyor",
+    "ozet": "İsrail ordusu, İran'ın dini lideri Mücteba Hamenei ile diğer üst düzey yetkilileri hedef aldığını ve askeri harekatını yoğunlaştıracağını duyurdu. Saldırıların ve bu açıklamanın ardından Hamenei'nin medya kuruluşu, \"zafer\" anlamına gelen Nasr Suresi'nden…",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2294000/israil-iran-bayrak-reuters-2295644.jpg"
+   },
+   {
     "baslik": "İsrail ordu sözcüsü, Meşhed kentinde İran lideri Mücteba Hamaney'i hedef aldıklarını açıkladı",
     "ozet": "İsrail ordu sözcüsü Effie Defrin, ABD ile ortaklaşa başlattıkları saldırılarda İran lideri Mücteba Hamaney'i Meşhed kentinde hedef aldıklarını duyurdu.",
     "kaynak": "TRT Haber, 2 Ocak",
@@ -137,18 +149,6 @@
     "ozet": "İsrail Başbakanı Gadi Eisenkot'un, Savunma Bakanı Avigdor Liberman ve güvenlik yetkilileriyle İran'a yönelik saldırılara ilişkin durum değerlendirmesi yapacağı bildirildi.",
     "kaynak": "TRT Haber, 2 Ocak",
     "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/eisenkot-2512056.jpg"
-   },
-   {
-    "baslik": "İran'daki Şazend Petrokimya Kompleksi vuruldu",
-    "ozet": "IRNA, İran'ın orta kesimindeki Merkezi eyaletinde bulunan Şazend Petrokimya Kompleksinin kısa süre önce vurulduğunu duyurdu.",
-    "kaynak": "TRT Haber, 2 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2290000/iran-ptrol-aa-2290315.jpg"
-   },
-   {
-    "baslik": "Irak resmi haber ajansı: Erbil Havaalanına 4 saldırı düzenlendi",
-    "ozet": "Irak resmi haber ajansı: Erbil Havaalanına 4 saldırı düzenlendi",
-    "kaynak": "TRT Haber, 2 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2442000/erbil-havalimani-aa-2443258.jpg"
    }
   ],
   "Ekonomi": [
@@ -353,6 +353,12 @@
   ],
   "Kültür-Sanat": [
    {
+    "baslik": "Halk kütüphanelerinde kitap sayısı 27,6 milyona, üye sayısı 7,5 milyona ulaştı",
+    "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Türkiye genelindeki halk kütüphanelerinde kitap sayısının 27,6 milyona, üye sayısının 7,5 milyona ulaştığını, geçen yıl yeni inşa edilen ve yenilenen 50 kütüphanenin hizmete açıldığını duyurdu.",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kutuphane-2514530.jpg"
+   },
+   {
     "baslik": "Kekova batığı BBC'nin 2026 bilimsel keşifler listesinde zirvede",
     "ozet": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Antalya'nın Kekova Adası açıklarında keşfedilen 4 bin 700 yıllık dünyanın bilinen en eski gemi batığının, BBC'nin 2026'nın en önemli 7 bilimsel keşfi listesinde ilk sırada yer aldığını duyurdu.",
     "kaynak": "TRT Haber, 1 Ocak",
@@ -393,12 +399,6 @@
     "ozet": "İstanbul Photo Awards fotoğraflarından oluşan \"Müşterek\" sergisi, 31 Aralık'a kadar ziyaretçilerle buluşacak.",
     "kaynak": "TRT Haber, 28 Aralık",
     "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/musterek-sergisi-aa-2513575.jpg"
-   },
-   {
-    "baslik": "Meşariku'lEnvari'nNebeviyye eserinin tıpkıbasımı tanıtıldı",
-    "ozet": "Okçular Vakfı ve Türkiye Yazma Eserler Kurumu Başkanlığı iş birliğiyle, Osmanlı hat ekolünün kurucularından Şeyh Hamdullah hattıyla hazırlanan, İslam alimi Sagani'nin sahih hadislere dayanan \"Meşariku'l-Envari'n-Nebeviyye\" adlı eserinin tıpkıbasımı tanıtıldı…",
-    "kaynak": "TRT Haber, 28 Aralık",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/2513535.jpg"
    }
   ]
  },
