@@ -1,12 +1,36 @@
 {
- "guncelleme": "2027-01-02T01:14Z",
+ "guncelleme": "2027-01-02T09:14Z",
  "bolumler": {
   "Manşet": [
    {
-    "baslik": "İran basını: ABD ve İsrail'in düzenlediği saldırılarda 1 çocuk hayatını kaybetti",
-    "ozet": "ABD ve İsrail'in İran'a düzenlediği saldırılarda 2 yaşındaki çocuğun hayatını kaybettiği bildirildi.",
+    "baslik": "Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü",
+    "ozet": "ABD Başkanı Donald Trump, bu gece İran'a yönelik saldırılarda İran lideri Mücteba Hamaney ve Devrim Muhafızları Ordusu Komutanı Ahmed Vahidi'nin katıldığı bir toplantının hedef alındığını ve söz konusu liderlerin ölmüş olabileceğini ileri sürdü.",
     "kaynak": "TRT Haber, 2 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/iran-fuze-misilleme-2514414.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2446000/mucteba-hamaney-reu-2446067.jpg"
+   },
+   {
+    "baslik": "İran Cumhurbaşkanı Pezeşkiyan: Ezici bir yanıt vereceğiz",
+    "ozet": "İran Cumhurbaşkanı Mesud Pezeşkiyan, ABD ve İsrail'in ülkesine yönelik saldırılarını kınayarak İran güçlerinin \"ezici\" bir yanıt vereceğini açıkladı. Pezeşkiyan, hükümetin savunma çabalarının yanı sıra kesintisiz hizmet sunmayı sürdüreceğini belirterek ulusal…",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2436000/pezeskiyan-aa-2436597.jpg"
+   },
+   {
+    "baslik": "Katar ve Suudi Arabistan hedef alındı",
+    "ozet": "Suudi Arabistan'ın başkenti Riyad'daki ABD Büyükelçiliğine 2 füze isabet etti Katar İçişleri Bakanlığı ise El Vakra kentindeki bir lojistik tesis İHA ile hedef alındı açıklaması yaptı.",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2444000/katar-afp-2444740.jpg"
+   },
+   {
+    "baslik": "Irak Savunma Bakanlığı: Karargaha düzenlenen hava saldırısında 4 asker hayatını kaybetti",
+    "ozet": "Irak Savunma Bakanlığı: Rutba bölgesinde orduya ait bir karargaha düzenlenen hava saldırısında 4 asker hayatını kaybetti, 14 asker yaralandı. Irak Sivil Havacılık Kurumu \"Hava sahası 24 saat boyunca tüm uçuşlar için kapatıldı\" açıklaması yaptı.",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2450000/irak-2451191.jpg"
+   },
+   {
+    "baslik": "Trump'ın vurabiliriz dediği Kazma Dağı neden önemli?",
+    "ozet": "ABD Başkanı Donald Trump'ın savaş sona ermeden Kazma Dağı'nın hedef alınabileceğini açıklaması İran'ın yer altı nükleer tesisine ev sahipliği yaptığı iddia edilen Kazma Dağı'nı yeniden gündeme taşıdı.",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kazma-dagi-aa-2514444.jpg"
    },
    {
     "baslik": "NYT: İran'a yönelik saldırılarda üst düzey yetkililerin konutları da hedef alındı",
@@ -15,43 +39,49 @@
     "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2454000/abd-iran-2454861.jpg"
    },
    {
-    "baslik": "Katil İsrailin yeni yılın ilk gününde Gazze'ye yaptığı saldırılarda 20 kişi hayatını kaybetti",
-    "ozet": "Ölenlerden en az 2'sinin çocuk, 2'sinin kadın olduğu aktarılırken, net sayıya ilişkin henüz bilgi alınamadı.",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-2514402.jpg"
-   },
-   {
-    "baslik": "Galata Köprüsü'nden dünyaya Gazze mesajı",
-    "ozet": "Türkiye Gençlik Vakfı (TÜGVA) öncülüğünde, Milli İrade Platformu ve İnsanlık İttifakı çatısı altında, Filistin'deki katliamın durdurulması amacıyla \"Herkes sussa biz susmayız, Filistin için Galata'dayız!\" sloganıyla Galata Köprüsü'nde yüz binlerce kişi bir…",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-yuruyus-aa-2514365.jpg"
-   },
-   {
-    "baslik": "Dünyada çocuklara sosyal medya kısıtlamaları yaygınlaşıyor",
-    "ozet": "Dünya genelinde birçok ülke, çocukların sağlığı ve güvenliği konusundaki endişeler nedeniyle 2026'da reşit olmayanların sosyal medya erişimini kısıtladı. En yaygın yaş eşiğinin 16 olduğu bu süreçte, aralarında Türkiye'nin de bulunduğu çok sayıda ülkede erişim…",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2302000/sosyal-medya-begeni-cocuk-getty-2303048.jpg"
-   },
-   {
-    "baslik": "Van'ın Muradiye ilçesinde okullar bir hafta tatil edildi",
-    "ozet": "Van'ın Muradiye ilçesinde, 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle eğitime bir hafta ara verildi.",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2162000/okul-sinif-2162021.jpg"
-   },
-   {
-    "baslik": "ABD ve İsrail'den İran'a yeni saldırı",
-    "ozet": "ABD ve İsrail, İran'a yeni saldırı başlattı. Başta başkent Tahran, Meşhed, İsfahan olmak üzere İran’ın birçok kentinde patlama sesleri duyuldu. İran da saldırıların ardından İsrail'e misilleme saldırıları düzenledi.",
+    "baslik": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi, ABD ve İsrail tarafından saldırıya uğradı",
+    "ozet": "İran Atom Enerjisi Kurumu, ABD ve İsrail’in Kum kentindeki Fordo Nükleer Tesisi'ne saldırı düzenlediğini açıkladı.",
     "kaynak": "TRT Haber, 2 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2446000/iran-saldiri-aa-2446883.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2372000/fordo-nukleer-tesisi-2373477.jpg"
    },
    {
-    "baslik": "İlkokul öğrencilerinin KAAN sevinci",
-    "ozet": "Ankara'nın Kahramankazan ilçesindeki bir ilkokulda öğrenciler, okul bahçesinde bulundukları sırada Milli Muharip Uçak KAAN P1'in uçuşuna tanıklık etti.",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kaan-ucus-ogrenci-2514374.jpg"
+    "baslik": "İran Devrim Muhafızları: AmerikanSiyonist düşman hain hedeflerine ulaşamadı",
+    "ozet": "İran Devrim Muhafızları Ordusu, ABD ve İsrail’in İran’a başlattığı saldırılara ilişkin, “Amerikan-Siyonist düşman hain hedeflerine ulaşamadı.” açıklamasında bulundu.",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2450000/abd-iran-israil-2451783.jpg"
    }
   ],
   "Gündem": [
+   {
+    "baslik": "Ankara'da yeni yılın yargı gündemi: Kritik davalar ve soruşturmalar peş peşe görülecek",
+    "ozet": "Ankara'da yeni yılın ilk günlerinden itibaren terör ve örgütlü suçlardan belediyelere yönelik yolsuzluk soruşturmalarına, kamuoyunda yakından takip edilen davalara kadar yoğun yargı gündemi yaşanacak.",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1766000/ankara-adliye-aa-1767512.jpg"
+   },
+   {
+    "baslik": "Türkiye'nin su alanındaki bilimsel birikimi uluslararası platformlara taşınacak",
+    "ozet": "Türkiye Su Enstitüsü (SUEN) Başkanı Prof. Dr. Lütfi Akca, 2027'de uluslararası su politikalarının şekillendirilmesine katkı sunmayı hedeflediklerini belirterek, Türkiye'nin su alanındaki bilimsel birikimini ve tecrübesini uluslararası platformlara taşımayı…",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1880000/atik-su-aritma-aa-1881029.jpg"
+   },
+   {
+    "baslik": "Türkiye'nin Havana Büyükelçiliği, tahliye edildiğine yönelik iddiaları yalanladı",
+    "ozet": "Türkiye'nin Havana Büyükelçiliği, bazı sosyal medya hesaplarında yer alan Büyükelçiliğin tahliye edildiğine dair iddiaların gerçeği yansıtmadığını ve faaliyetlerin olağan şekilde sürdürüldüğünü bildirdi.",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1760000/disisleri-bakanligi-depo-1761788.jpg"
+   },
+   {
+    "baslik": "Hind Receb'in annesinden dünyaya çağrı: Çocukların ölümüne lütfen alışmayın",
+    "ozet": "Katil İsrail askerlerince Gazze'de 6 yaşında öldürülen Hind Receb'in annesi Visam, Galata Köprüsü'ndeki Filistin'e destek eyleminde konuştu. Gazze'deki annelerin ertesi güne çocuksuz uyanmaktan korktuğunu belirten Visam, dünya halklarına sessiz kalmama…",
+    "kaynak": "TRT Haber, 1 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/visam-2514493.jpg"
+   },
+   {
+    "baslik": "Çelik: Gazze'deki masum sivillere yapılan saldırıları lanetliyoruz",
+    "ozet": "AK Parti Sözcüsü Ömer Çelik, Gazze'de sivillere yönelik saldırıları lanetleyerek, kalıcı huzurun ancak barış cümlelerinin sahadaki karşılığının üretilmesiyle mümkün olacağını belirtti.",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/omer-celik-aa-2513569.jpg"
+   },
    {
     "baslik": "Dışişleri Bakanlığı'ndan katil İsrail'in Gazze'ye yönelik saldırılarına tepki",
     "ozet": "Dışişleri Bakanlığı, \"İsrail'in Gazze'de aralarında kadın ve çocukların da bulunduğu sivillerin hayatını kaybetmesine yol açan saldırılarını en güçlü şekilde kınıyoruz\" açıklamasını yaptı.",
@@ -69,136 +99,106 @@
     "ozet": "İçişleri Bakanı Mustafa Çiftçi, Kırşehir'in Mucur Belediyesinin memur alımına ilişkin iddiaların incelenmesi için talimat verdiğini açıkladı. Bakan Çiftçi, \"Yüksek puanlı adayların başvurularının hangi gerekçeyle reddedildiği tek tek mercek altına…",
     "kaynak": "TRT Haber, 1 Ocak",
     "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2506000/mustafa-ciftciiha-2507441.jpg"
-   },
-   {
-    "baslik": "Filenin Sultanları 'dünyanın en iyi 9. takımı'",
-    "ozet": "Türkiye A Milli Kadın Voleybol Takımımız, Uluslararası Spor Basını Birliği'nin 2026 yılı oylamasında yılın takımları kategorisinde 9. oldu. İspanya Erkek Futbol Milli Takımı birinci, Paris Saint-Germain futbol takımı ikinci, Arjantin Erkek Futbol Milli Takımı…",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2470000/filenin-sultanlari-aa-2470376.jpg"
-   },
-   {
-    "baslik": "Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret etti",
-    "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan, yılın ilk gününde Rize Kültür ve Sanat Merkezi'ni ziyaret etti.",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/emine-erdogan-rize-2514380.jpg"
-   },
-   {
-    "baslik": "ROKETSAN 2026'yı küresel başarı ve rekorlarla kapattı",
-    "ozet": "Türkiye'nin roket, füze ve mühimmat teknolojilerindeki öncü kuruluşu ROKETSAN, 2026 yılında küresel başarı ve rekorlara imza attı. İhracatta 1 milyar dolar barajını aşan ROKETSAN'ın ürün ve sistemleri 40'tan fazla ülkede kullanılıyorç",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2458000/roketsan-saha-2026-2458601.jpg"
-   },
-   {
-    "baslik": "Tuzla'da kaçak silah imalathanesine operasyon",
-    "ozet": "Tuzla'da bir depoya düzenlenen operasyonda 103 ruhsatsız tabanca ele geçirildi, 2 şüpheli gözaltına alındı.",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kacak-silah-imalat-2514379.jpg"
-   },
-   {
-    "baslik": "Diyanet İşleri Başkanlığının Stratejik Planı güncellendi",
-    "ozet": "Diyanet İşleri Başkanlığı, dini kavram ve değerleri istismar eden yapı, oluşum, eylem ve söylemler hakkında toplumu bilinçlendirecek, din hizmetlerinin nicelik ve niteliğini artıracak.",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1486000/diyanet-isleri-baskanligi-1486102.jpg"
    }
   ],
   "Dünya": [
    {
-    "baslik": "NYT: İran'a yönelik saldırılarda üst düzey yetkililerin konutları da hedef alındı",
-    "ozet": "ABD ve İsrail’in İran’a yönelik saldırılarında İran Cumhurbaşkanı Birinci Yardımcısı Muhammed Rıza Arif, Meclis Başkanı General Muhammed Bakır Galibaf, İran Yargı Erki Başkanı Gulamhüseyin Muhseni Ejei ve İçişleri Bakanı İskender Mümini'nin evlerinin de hedef…",
+    "baslik": "İsrail ordu sözcüsü, Meşhed kentinde İran lideri Mücteba Hamaney'i hedef aldıklarını açıkladı",
+    "ozet": "İsrail ordu sözcüsü Effie Defrin, ABD ile ortaklaşa başlattıkları saldırılarda İran lideri Mücteba Hamaney'i Meşhed kentinde hedef aldıklarını duyurdu.",
     "kaynak": "TRT Haber, 2 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2454000/abd-iran-2454861.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2446000/mucteba-hamaney-reu-2446067.jpg"
    },
    {
-    "baslik": "Ürdün: Füze saldırısı nedeniyle hava savunma sistemleri devreye girdi",
-    "ozet": "ABD-İsrail'in İran'a yönelik saldırıları ve Tahran yönetiminin misillemelerinin ardından Ürdün'de füze saldırısı nedeniyle hava savunma sistemlerinin devreye girdiği bildirildi.",
-    "kaynak": "TRT Haber, 2 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/urdun-2514418.jpg"
-   },
-   {
-    "baslik": "İran basını: ABD ve İsrail'in düzenlediği saldırılarda 1 çocuk hayatını kaybetti",
-    "ozet": "ABD ve İsrail'in İran'a düzenlediği saldırılarda 2 yaşındaki çocuğun hayatını kaybettiği bildirildi.",
-    "kaynak": "TRT Haber, 2 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/iran-fuze-misilleme-2514414.jpg"
-   },
-   {
-    "baslik": "Birleşik Arap Emirlikleri: Hava savunma sistemleri ülkemize yönelik bir füze tehdidi tespit etti",
-    "ozet": "ABD-İsrail'in saldırıları ve İran'ın misillemelerinin ardından Birleşik Arap Emirlikleri (BAE), ülkeye yönelik füze tehdidi tespit edildiğini açıkladı.",
-    "kaynak": "TRT Haber, 2 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2088000/bae-iran-2089134.jpg"
-   },
-   {
-    "baslik": "İsrail ordusu: İrandan İsraile doğru üçüncü kez füzeler ateşlendi",
-    "ozet": "İsrail ordusu, İran'dan İsrail'e yönelik üçüncü kez füzelerin fırlatıldığının tespit edildiğini duyurdu.",
+    "baslik": "İranlı bakan yardımcısı, ABD ve İsrail'in saldırılarında 3 kentteki akademik merkezlerin hedef alındığını açıkladı",
+    "ozet": "ABD ve İsrail'in İran'a yönelik saldırılarında Şiraz, İsfahan ve Çabahar'daki akademik merkezlerin hedef alındığı bildirildi.",
     "kaynak": "TRT Haber, 2 Ocak",
     "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/fuze-irandan-2514415.jpg"
    },
    {
-    "baslik": "İnternet izleme kuruluşu Netblocks: İran'da internete erişim neredeyse tamamen kesildi",
-    "ozet": "ABD-İsrail'in saldırılarının ardından İran'da internete erişimin neredeyse tamamen kesildiği bildirildi.",
+    "baslik": "GKRY'de hava saldırısı alarmı verilerek halktan sığınaklara gitmeleri istendi",
+    "ozet": "İsrail ordusunun, ABD ile ortak saldırıları ve Tahran'ın misilleme olarak başlattığı füze dalgasının ardından Güney Kıbrıs Rum Yönetimi'ndeki (GKRY) Limasol kentinde sabaha karşı hava saldırısı alarmı verilerek halktan sığınaklara gitmeleri istendi.",
     "kaynak": "TRT Haber, 2 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2442000/2442138.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1582000/gkry-harita-1582308.jpg"
    },
    {
-    "baslik": "Suriye'nin güney hava koridorları 24 saatliğine uçuşlara kapatıldı",
-    "ozet": "Suriye Sivil Havacılık ve Hava Taşımacılığı Genel Kurumu, ABD'nin İran'a saldırıları nedeniyle ülkenin güney hava koridorlarının 24 saat süreyle geçici olarak kapatıldığını duyurdu.",
+    "baslik": "İran'a yönelik yenilenen saldırılar petrol fiyatlarında yeni yukarı yönlü baskı oluşturdu",
+    "ozet": "ABD ve İsrail'in İran'a düzenlediği hava saldırıları, 2026'da sert yükselen petrol fiyatları üzerinde yeni bir yukarı yönlü baskı oluşturdu. İran Devrim Muhafızları, Körfez ve Umman'daki petrol terminallerine tanker yanaşmasını yasaklayacağını açıklarken…",
     "kaynak": "TRT Haber, 2 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/israil-suriye-2511453.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2446000/iran-petrol-reuters-2446545.jpg"
    },
    {
-    "baslik": "İran Başsavcılığından 10 maddelik savaş uyarısı",
-    "ozet": "İran Başsavcılığı, ABD ve İsrail’in ülkeye yönelik saldırılarının ardından İran vatandaşları için 10 maddelik savaş uyarısı yayınladı.",
+    "baslik": "İsrail'deki Ben Gurion Havalimanı'nın 6 Ocak Çarşamba gününe kadar kapalı kalması bekleniyor",
+    "ozet": "İsrail Ulaştırma Bakanlığı yetkilileri, İran'a yönelik saldırıların ardından kapatılan Tel Aviv'deki Ben Gurion Havalimanı'nın çarşamba gününe kadar kapalı kalmasının beklendiğini bildirdi.",
     "kaynak": "TRT Haber, 2 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/iran-fuze-2514412.jpg"
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2120000/ben-gurion-israil-havaalani-2120696.jpg"
+   },
+   {
+    "baslik": "İsrail Başbakanı Eisenkot, İran'a saldırılara ilişkin güvenlik yetkilileriyle durum değerlendirmesi yapacak",
+    "ozet": "İsrail Başbakanı Gadi Eisenkot'un, Savunma Bakanı Avigdor Liberman ve güvenlik yetkilileriyle İran'a yönelik saldırılara ilişkin durum değerlendirmesi yapacağı bildirildi.",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/eisenkot-2512056.jpg"
+   },
+   {
+    "baslik": "İran'daki Şazend Petrokimya Kompleksi vuruldu",
+    "ozet": "IRNA, İran'ın orta kesimindeki Merkezi eyaletinde bulunan Şazend Petrokimya Kompleksinin kısa süre önce vurulduğunu duyurdu.",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2290000/iran-ptrol-aa-2290315.jpg"
+   },
+   {
+    "baslik": "Irak resmi haber ajansı: Erbil Havaalanına 4 saldırı düzenlendi",
+    "ozet": "Irak resmi haber ajansı: Erbil Havaalanına 4 saldırı düzenlendi",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2442000/erbil-havalimani-aa-2443258.jpg"
    }
   ],
   "Ekonomi": [
    {
-    "baslik": "Tarım ve Orman Bakanlığı'ndan 'beyaz et üretimi ve arzı'na ilişkin açıklama",
-    "ozet": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği'nin bugünden itibaren üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye veya tüketicileri olumsuz etkileyecek üretim daralmasına…",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2122000/tavuk-eti-2123087.jpg"
+    "baslik": "İstanbul'daki gıda toptancıları ramazanda temel gıda fiyatlarını sabitledi",
+    "ozet": "İstanbul'daki gıda toptancıları, yaklaşan ramazan ayı boyunca yağ, mercimek, pirinç ve kuru fasulye gibi temel gıda ürünlerinde fiyat artışı yapmayacaklarını açıkladı.",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1664000/sebze-a-1664884.jpg"
    },
    {
-    "baslik": "Mehmet Şimşek: Emeklilerin alım gücünü iyileştireceğiz, kazanımlar refaha yansıyacak",
-    "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, ekonomik kazanımların vatandaşların refahına daha güçlü yansıması için çalışmayı sürdüreceklerini belirterek, \"Önceliklerimiz emeklilerimizin alım gücünü iyileştirmek, sosyal konut projelerini hızlandırmak, gençlerimizin…",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2148000/mehmet-simsek-2149581.jpg"
+    "baslik": "Deniz üstü rüzgar enerjisinde ilk adım: 1000 megavatlık YEKA ihalesi 2027de",
+    "ozet": "Türkiye, ilk deniz üstü rüzgar enerjisine dayalı Yenilenebilir Enerji Kaynak Alanı (YEKA) ihalesini 2027'nin ilk çeyreğinde gerçekleştirecek.",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/deniz-ustu-ruzgar-2514509.jpg"
    },
    {
-    "baslik": "Elektrik santrallerine kasımda 1,09 milyar liralık destek",
-    "ozet": "Türkiye Elektrik İletim AŞ (TEİAŞ), 14 elektrik üretim santraline kasım ayı için 1 milyar 87 milyon 800 bin lira kapasite ödemesi yapacak.",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2330000/elektrik-dh-2330403.jpg"
+    "baslik": "Altyapısı tamamlanan OTB sayısı 32'ye çıkacak",
+    "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, tarımsal üretim için büyük önem taşıyan organize tarım bölgeleri (OTB) için 2027 yılında 10 milyar liralık ödenek ayırdıklarını ve bu dönemde 11'inin altyapısını daha tamamlayarak toplam OTB sayısını 32'ye ulaştırmayı…",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2264000/adana-tarim-iha-2265987.jpg"
    },
    {
-    "baslik": "2026'da 21 tünel ve 161 köprü tamamlandı",
-    "ozet": "Türkiye'de, 2026 yılında toplam 62,8 kilometre uzunluğunda 21 tünel ile 28,7 kilometre uzunluğunda 161 köprünün yapımı tamamlandı.",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/alacabel-tuneli-2514372.jpg"
+    "baslik": "TKDKdan hayvancılığa dev kaynak",
+    "ozet": "TKDK Başkanı Ahmet Antalyalı, IPARD kapsamında bugüne kadar hayvancılık alanında 4 bin 529 projeyle sözleşme imzaladıklarını belirterek, \"Bu projelere 951 milyon euro ödeme yaptık. Böylece, IPARD'da yaptığımız her 100 euroluk ödemenin yaklaşık 46 eurosu…",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2298000/ardahan-hayvancilik-a-2298320.jpg"
    },
    {
-    "baslik": "Enerjide siber güvenlik ihtiyacı artıyor",
-    "ozet": "Akıllı şebekeler, SCADA sistemleri ve bağlantılı cihazların yaygınlaşması enerji altyapılarının saldırı yüzeyini genişletiyor. Uluslararası Enerji Ajansı verileri ve sektör değerlendirmeleri, yapay zekanın hem tehdit hem savunma aracı olduğu yeni dönemde…",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2172000/enerji-uretimi-getty-2172234.jpg"
+    "baslik": "Fiber internet abone sayısı 11,2 milyona ulaştı",
+    "ozet": "Türkiye'nin fiber internet abone sayısı 5 yılda yaklaşık 6,6 milyon kişi artarak 2026'nın üçüncü çeyreğinde 11,2 milyona ulaştı.",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1546000/internet-bilgisayar-depo-1547777.jpg"
    },
    {
-    "baslik": "Enerji diplomasisinde dört kıtada Türkiye imzası",
-    "ozet": "Türkiye, 2026'da Avrupa, Asya, Afrika ve Kuzey Amerika'daki ülkeler ve küresel şirketlerle yürüttüğü enerji ve madencilik diplomasisiyle tedarik kaynaklarını çeşitlendirerek arz güvenliğini güçlendirdi.",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2448000/trt-enerji-2449841.jpg"
+    "baslik": "Boya kusurlu sıfır araç yenisiyle değiştirilecek",
+    "ozet": "İzmir'de sıfır kilometre satın aldığı otomobilin kaporta ve boya yüzeylerinde üretim kaynaklı kusurlar bulunduğunu bilirkişi raporuyla ortaya koyan tüketicinin açtığı davada, mahkeme \"gizli ayıplı\" olduğuna hükmettiği aracın yenisiyle değiştirilmesine karar…",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2194000/otomotiv-2194505.jpg"
    },
    {
-    "baslik": "Aralık ayı enflasyonu pazartesi günü açıklanacak",
-    "ozet": "Türkiye İstatistik Kurumu (TÜİK), aralık ayı enflasyon verilerini 4 Ocak Pazartesi günü saat 10.00'da duyuracak.",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2492000/enflasyon-stok-2493448.jpg"
+    "baslik": "Turizme konu ürünlerdeki arzın yüzde 48,3'ü iç turizm tüketiminden oluştu",
+    "ozet": "Türkiye'de 2025 yılı itibarıyla seyahat acenteleri ve diğer rezervasyon hizmetlerindeki 222 milyar 410 milyon 102 bin 700 liralık yurt içi arzın tamamının iç turizm kapsamında olduğu görüldü.",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2366000/havalimani-getty-2367174.jpg"
    },
    {
-    "baslik": "Ticaret Bakanlığından ArGe ve teknoloji amaçlı ithalatta gümrük kolaylığı",
-    "ozet": "Ticaret Bakanlığı, bilimsel ve teknolojik araştırma, geliştirme (Ar-Ge) ve benzeri faaliyetlerde kullanılacak eşyanın posta ve hızlı kargo yoluyla ithalatına kolaylık getirildiğini duyurdu.",
-    "kaynak": "TRT Haber, 1 Ocak",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2334000/ticaret-bakanligi-2334774.jpg"
+    "baslik": "Küresel piyasalar jeopolitik gerilimlerin gölgesinde verilere odaklandı",
+    "ozet": "Küresel piyasalarda, ABD Merkez Bankasının (Fed) faiz artırımlarına devam edeceğine ilişkin endişeler, jeopolitik ve ticari gerilimler ile siber saldırı endişeleriyle yılın son haftasında karışık bir seyir izlenirken gözler gelecek hafta ABD'de açıklanacak…",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2152000/ekonomi-2153970.jpg"
    }
   ],
   "Spor": [
@@ -253,6 +253,12 @@
   ],
   "Teknoloji": [
    {
+    "baslik": "Bilişim sektörü 2027'de çift haneli büyüme hedefliyor",
+    "ozet": "Bilişim Sanayicileri Derneği (TÜBİSAD) Yönetim Kurulu Başkanı Mehmet Ali Tombalak, \"2027 yılında mevcut yatırım kararlarının somutlaşmasını, yeni uluslararası yatırımlara yönelik girişimlerin artmasını ve yerli servis sağlayıcılarımızın kapasite artışlarıyla…",
+    "kaynak": "TRT Haber, 2 Ocak",
+    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2304000/bilgisayar-sunucu-2305610.jpg"
+   },
+   {
     "baslik": "Prof. Dr. Gazi Yaşargil'in bilimsel mirasına TÜBİTAK'tan anlamlı ödül",
     "ozet": "Yeditepe Üniversitesi Tıp Fakültesi Beyin ve Sinir Cerrahisi Anabilim Dalı eski öğretim üyesi merhum Prof. Dr. M. Gazi Yaşargil, bilim dünyasına yaptığı öncü katkılar dolayısıyla TÜBİTAK Hizmet Ödülü'ne layık görüldü.",
     "kaynak": "TRT Haber, 31 Aralık",
@@ -293,12 +299,6 @@
     "ozet": "Sanayi ve Teknoloji Bakanlığı, Teknolojiye, tasarıma ve yenilikçi fikirlere ilgi duyan 5. ve 6. sınıf öğrencileri için \"DENEYAP Kış Okulu\" programı başlattı. Bakanlık, programa başvurular için son tarihin 4 Ocak 2027 olduğunu duyurdu.",
     "kaynak": "TRT Haber, 25 Aralık",
     "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/deneyap-aa-2513179.jpg"
-   },
-   {
-    "baslik": "BİLGE'den yeni yapay zeka modelleri doğacak",
-    "ozet": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (TÜBİTAK), gelecek yıl Türk yapay zekası BİLGE temelinde yeni yapay zeka türevleri ve uygulamaları geliştirilmesi amacıyla iki ulusal yarışma düzenleyecek.",
-    "kaynak": "TRT Haber, 25 Aralık",
-    "gorsel": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/turk-yapay-zekasi-bilge-2509859.jpg"
    }
   ],
   "Sağlık": [
